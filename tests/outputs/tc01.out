@@ -1,0 +1,123 @@
+
+=== CPU Scheduling Simulator ===
+Current Processes Loaded: 4
+1. Enter Custom Processes
+2. Load Default Sample Processes
+3. Run FCFS
+4. Run SJF (Non-Preemptive)
+5. Run SRTF (Preemptive SJF)
+6. Run Priority (Non-Preemptive)
+7. Run Round Robin
+8. Run All Algorithms (Compare)
+0. Exit
+Select option: Enter number of processes: Process P1 (Arrival Burst Priority): Loaded 1 custom processes.
+
+=== CPU Scheduling Simulator ===
+Current Processes Loaded: 1
+1. Enter Custom Processes
+2. Load Default Sample Processes
+3. Run FCFS
+4. Run SJF (Non-Preemptive)
+5. Run SRTF (Preemptive SJF)
+6. Run Priority (Non-Preemptive)
+7. Run Round Robin
+8. Run All Algorithms (Compare)
+0. Exit
+Select option: Enter Time Quantum for Round Robin: 
+============================================================
+  First-Come, First-Served (FCFS)
+============================================================
+
+Gantt Chart:
+ +-------+
+ |  P1   |
+ +-------+
+ 0       5
+
+PID     Arrival   Burst     Priority  Completion  Turnaround  Waiting   
+------------------------------------------------------------------------
+P1      0         5         2         5           5           0         
+------------------------------------------------------------------------
+Average Turnaround Time : 5.00
+Average Waiting Time    : 0.00
+
+============================================================
+  Shortest Job First (SJF - Non-Preemptive)
+============================================================
+
+Gantt Chart:
+ +-------+
+ |  P1   |
+ +-------+
+ 0       5
+
+PID     Arrival   Burst     Priority  Completion  Turnaround  Waiting   
+------------------------------------------------------------------------
+P1      0         5         2         5           5           0         
+------------------------------------------------------------------------
+Average Turnaround Time : 5.00
+Average Waiting Time    : 0.00
+
+============================================================
+  Shortest Remaining Time First (SRTF - Preemptive SJF)
+============================================================
+
+Gantt Chart:
+ +-------+
+ |  P1   |
+ +-------+
+ 0       5
+
+PID     Arrival   Burst     Priority  Completion  Turnaround  Waiting   
+------------------------------------------------------------------------
+P1      0         5         2         5           5           0         
+------------------------------------------------------------------------
+Average Turnaround Time : 5.00
+Average Waiting Time    : 0.00
+
+============================================================
+  Priority Scheduling (Lower Number = Higher Priority)
+============================================================
+
+Gantt Chart:
+ +-------+
+ |  P1   |
+ +-------+
+ 0       5
+
+PID     Arrival   Burst     Priority  Completion  Turnaround  Waiting   
+------------------------------------------------------------------------
+P1      0         5         2         5           5           0         
+------------------------------------------------------------------------
+Average Turnaround Time : 5.00
+Average Waiting Time    : 0.00
+
+============================================================
+  Round Robin (Time Quantum = 2)
+============================================================
+
+Gantt Chart:
+ +-------+-------+-------+
+ |  P1   |  P1   |  P1   |
+ +-------+-------+-------+
+ 0       2       4       5
+
+PID     Arrival   Burst     Priority  Completion  Turnaround  Waiting   
+------------------------------------------------------------------------
+P1      0         5         2         5           5           0         
+------------------------------------------------------------------------
+Average Turnaround Time : 5.00
+Average Waiting Time    : 0.00
+
+=== CPU Scheduling Simulator ===
+Current Processes Loaded: 1
+1. Enter Custom Processes
+2. Load Default Sample Processes
+3. Run FCFS
+4. Run SJF (Non-Preemptive)
+5. Run SRTF (Preemptive SJF)
+6. Run Priority (Non-Preemptive)
+7. Run Round Robin
+8. Run All Algorithms (Compare)
+0. Exit
+Select option: 
